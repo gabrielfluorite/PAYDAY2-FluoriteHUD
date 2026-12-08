@@ -9,7 +9,7 @@
 
 **FluoriteHUD** was made with **solo stealth** in mind. Since some Payday 2 missions spawn new enemies and new civilians during the heist, this HUD is particularly useful because it allows you to **distinguish** how many enemies/civs are actually new spawns or not.
 
-In **Art Galler**y for example, there's an inspector who appears after a few eliminations, and it's pretty helpful to **know when** he spawns and if he has **already left**.
+In **Art Gallery** for example, there's an inspector who appears after a few eliminations, and it's pretty helpful to **know when** he spawns and if he has **already left**.
 
 In another example, **Bank Heist** can spawn new civilians walking down the streets and they can ruin your heist if you don't know they're there. With **FluoriteHUD**, when the new civs appear, you'll have an **indicator showing you that**.
 
